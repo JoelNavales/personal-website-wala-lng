@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF3B0" />
+      <stop offset="65%" stop-color="#F2B73F" />
+      <stop offset="100%" stop-color="#CB7C20" />
+    </radialGradient>
+    <radialGradient id="petalGrad1" cx="50%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#FFB3C1" />
+      <stop offset="55%" stop-color="#F47A95" />
+      <stop offset="100%" stop-color="#D64567" />
+    </radialGradient>
+    <radialGradient id="petalGrad2" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#FFCCD5" />
+      <stop offset="65%" stop-color="#FB8CA4" />
+      <stop offset="100%" stop-color="#E25679" />
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#54121F" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <!-- Back petals -->
+    <g transform="translate(32,32)">
+      <ellipse cx="0" cy="-18" rx="8.5" ry="13" fill="url(#petalGrad1)" opacity="0.96" />
+      <ellipse cx="0" cy="-18" rx="8.5" ry="13" fill="url(#petalGrad1)" opacity="0.96" transform="rotate(72)" />
+      <ellipse cx="0" cy="-18" rx="8.5" ry="13" fill="url(#petalGrad1)" opacity="0.96" transform="rotate(144)" />
+      <ellipse cx="0" cy="-18" rx="8.5" ry="13" fill="url(#petalGrad1)" opacity="0.96" transform="rotate(216)" />
+      <ellipse cx="0" cy="-18" rx="8.5" ry="13" fill="url(#petalGrad1)" opacity="0.96" transform="rotate(288)" />
+    </g>
+
+    <!-- Front layered petals -->
+    <g transform="translate(32,32) rotate(36)">
+      <ellipse cx="0" cy="-16.5" rx="8" ry="12" fill="url(#petalGrad2)" />
+      <ellipse cx="0" cy="-16.5" rx="8" ry="12" fill="url(#petalGrad2)" transform="rotate(72)" />
+      <ellipse cx="0" cy="-16.5" rx="8" ry="12" fill="url(#petalGrad2)" transform="rotate(144)" />
+      <ellipse cx="0" cy="-16.5" rx="8" ry="12" fill="url(#petalGrad2)" transform="rotate(216)" />
+      <ellipse cx="0" cy="-16.5" rx="8" ry="12" fill="url(#petalGrad2)" transform="rotate(288)" />
+    </g>
+
+    <!-- Center pistil -->
+    <circle cx="32" cy="32" r="7.5" fill="url(#centerGlow)" />
+    <circle cx="32" cy="32" r="4.2" fill="#FFF8D6" opacity="0.65" />
+
+    <!-- Center stamen dots -->
+    <circle cx="32" cy="27.2" r="1.1" fill="#8B4D10" opacity="0.8" />
+    <circle cx="36" cy="29" r="1.1" fill="#8B4D10" opacity="0.8" />
+    <circle cx="36" cy="34.8" r="1.1" fill="#8B4D10" opacity="0.8" />
+    <circle cx="32" cy="36.8" r="1.1" fill="#8B4D10" opacity="0.8" />
+    <circle cx="28" cy="34.8" r="1.1" fill="#8B4D10" opacity="0.8" />
+    <circle cx="28" cy="29" r="1.1" fill="#8B4D10" opacity="0.8" />
+  </g>
+</svg>
